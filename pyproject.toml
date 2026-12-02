@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+[project]
+name = "kraken_alt_hash"
+version = "0.1.0"
+authors = [
+  {name="Pavel Ugreninov", email="ugrnpavel@gmail.com"},
+  {name="Daniil Smutin"},
+]
+description = "An alternative for kraken2 hashing implementation"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "pandas",
+  "mmh3",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.optional-dependencies]
+test = ["pytest", "scikit-learn"]
+analysis = ["matplotlib", "seaborn"]

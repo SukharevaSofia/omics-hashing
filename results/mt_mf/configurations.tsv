@@ -1,0 +1,33 @@
+configuration	hash	mode	parameters	split_args	hash_args
+murmur3_standard	murmur3	standard	-k 30	-k 30	-H murmur3
+murmur3_s_7_14_21	murmur3	s_7_14_21	-k 30 -s 7 14 21	-k 30	-H murmur3 -s 7 14 21
+murmur3_m_25_1	murmur3	m_25_1	-k 30 -m 25 1	-k 30	-H murmur3 -m 25 1
+murmur3_both_m_25_1_s_7_14_21	murmur3	both_m_25_1_s_7_14_21	-k 30 -m 25 1 -s 7 14 21	-k 30	-H murmur3 -m 25 1 -s 7 14 21
+murmur3_standard_g_1_1	murmur3	standard_g_1_1	-k 30 -g 1 1	-k 30 -g 1 1	-H murmur3
+murmur3_standard_g_2_1	murmur3	standard_g_2_1	-k 30 -g 2 1	-k 30 -g 2 1	-H murmur3
+murmur3_standard_g_3_1	murmur3	standard_g_3_1	-k 30 -g 3 1	-k 30 -g 3 1	-H murmur3
+murmur3_standard_g_1_2	murmur3	standard_g_1_2	-k 30 -g 1 2	-k 30 -g 1 2	-H murmur3
+encode2bit_standard	encode2bit	standard	-k 30	-k 30	-H encode2bit
+encode2bit_s_7_14_21	encode2bit	s_7_14_21	-k 30 -s 7 14 21	-k 30	-H encode2bit -s 7 14 21
+encode2bit_m_25_1	encode2bit	m_25_1	-k 30 -m 25 1	-k 30	-H encode2bit -m 25 1
+encode2bit_both_m_25_1_s_7_14_21	encode2bit	both_m_25_1_s_7_14_21	-k 30 -m 25 1 -s 7 14 21	-k 30	-H encode2bit -m 25 1 -s 7 14 21
+encode2bit_standard_g_1_1	encode2bit	standard_g_1_1	-k 30 -g 1 1	-k 30 -g 1 1	-H encode2bit
+encode2bit_standard_g_2_1	encode2bit	standard_g_2_1	-k 30 -g 2 1	-k 30 -g 2 1	-H encode2bit
+encode2bit_standard_g_3_1	encode2bit	standard_g_3_1	-k 30 -g 3 1	-k 30 -g 3 1	-H encode2bit
+encode2bit_standard_g_1_2	encode2bit	standard_g_1_2	-k 30 -g 1 2	-k 30 -g 1 2	-H encode2bit
+polynomial_hash_standard	polynomial_hash	standard	-k 30	-k 30	-H polynomial_hash
+polynomial_hash_s_7_14_21	polynomial_hash	s_7_14_21	-k 30 -s 7 14 21	-k 30	-H polynomial_hash -s 7 14 21
+polynomial_hash_m_25_1	polynomial_hash	m_25_1	-k 30 -m 25 1	-k 30	-H polynomial_hash -m 25 1
+polynomial_hash_both_m_25_1_s_7_14_21	polynomial_hash	both_m_25_1_s_7_14_21	-k 30 -m 25 1 -s 7 14 21	-k 30	-H polynomial_hash -m 25 1 -s 7 14 21
+polynomial_hash_standard_g_1_1	polynomial_hash	standard_g_1_1	-k 30 -g 1 1	-k 30 -g 1 1	-H polynomial_hash
+polynomial_hash_standard_g_2_1	polynomial_hash	standard_g_2_1	-k 30 -g 2 1	-k 30 -g 2 1	-H polynomial_hash
+polynomial_hash_standard_g_3_1	polynomial_hash	standard_g_3_1	-k 30 -g 3 1	-k 30 -g 3 1	-H polynomial_hash
+polynomial_hash_standard_g_1_2	polynomial_hash	standard_g_1_2	-k 30 -g 1 2	-k 30 -g 1 2	-H polynomial_hash
+hash_family_standard	hash_family	standard	-k 30 -p 2	-k 30	-H hash_family -p 2
+hash_family_s_7_14_21	hash_family	s_7_14_21	-k 30 -p 2 -s 7 14 21	-k 30	-H hash_family -p 2 -s 7 14 21
+hash_family_m_25_1	hash_family	m_25_1	-k 30 -p 2 -m 25 1	-k 30	-H hash_family -p 2 -m 25 1
+hash_family_both_m_25_1_s_7_14_21	hash_family	both_m_25_1_s_7_14_21	-k 30 -p 2 -m 25 1 -s 7 14 21	-k 30	-H hash_family -p 2 -m 25 1 -s 7 14 21
+hash_family_standard_g_1_1	hash_family	standard_g_1_1	-k 30 -g 1 1 -p 2	-k 30 -g 1 1	-H hash_family -p 2
+hash_family_standard_g_2_1	hash_family	standard_g_2_1	-k 30 -g 2 1 -p 2	-k 30 -g 2 1	-H hash_family -p 2
+hash_family_standard_g_3_1	hash_family	standard_g_3_1	-k 30 -g 3 1 -p 2	-k 30 -g 3 1	-H hash_family -p 2
+hash_family_standard_g_1_2	hash_family	standard_g_1_2	-k 30 -g 1 2 -p 2	-k 30 -g 1 2	-H hash_family -p 2

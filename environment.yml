@@ -1,0 +1,14 @@
+name: hashing
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - mmh3
+  - pytest
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - hatchling
+  - pip

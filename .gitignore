@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.out/
+dist/
+build/
+*.egg-info/
+tests/test_genomes/
+
+# benchmark outputs
+benchmark/results*/
+benchmark/analysis*/
+benchmark/logs/
+benchmark/e2b_check_*.out
+.~lock.*#

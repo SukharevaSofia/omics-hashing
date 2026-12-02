@@ -1,0 +1,9 @@
+genome	distinct_values
+Ref_E.coli_K-12	4557874
+Ref_E.coli_O157:H	5334034
+Ref_P.aeruginosa	6206477
+Ref_S.sonnei	4554972
+Test_E.coli_K-12	4585649
+Test_E.coli_O157:H	5450306
+Test_P.aeruginosa	6487074
+Test_S.sonnei	4650628
